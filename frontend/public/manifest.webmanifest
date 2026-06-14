@@ -1,0 +1,17 @@
+{
+  "name": "Kirti Bills",
+  "short_name": "Kirti Bills",
+  "description": "Simple invoice generator for Kirti Traders",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "icons": [
+    {
+      "src": "/icons.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

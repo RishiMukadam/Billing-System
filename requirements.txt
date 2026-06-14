@@ -1,0 +1,37 @@
+﻿# Kirti Traders Billing System - Render Requirements
+
+Runtime requirements:
+- Node.js 20+ or 22+
+- npm
+- Render Web Service for backend
+- Render Static Site for frontend
+- Supabase project with tables from backend/supabase-schema.sql
+- Gmail SMTP app password or another SMTP provider
+
+Backend install command:
+npm install
+
+Backend start command:
+node index.js
+
+Frontend build command:
+npm install && npm run build
+
+Frontend publish directory:
+dist
+
+Required backend environment variables on Render:
+SUPABASE_URL
+SUPABASE_KEY
+SMTP_HOST
+SMTP_PORT
+SMTP_SECURE
+SMTP_EMAIL
+SMTP_PASSWORD
+SMTP_FROM
+PUPPETEER_CACHE_DIR=/opt/render/project/.cache/puppeteer
+
+Required frontend environment variable on Render:
+VITE_API_URL - set by render.yaml from backend service host
+
+After deploy, open backend /api/health/checklist and confirm all checks are true.
